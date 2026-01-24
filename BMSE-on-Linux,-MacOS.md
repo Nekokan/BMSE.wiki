@@ -1,36 +1,4 @@
-<!-- omit in toc -->
 # Linux, MacOS環境でのBMS制作
-
-<details>
-<summary>目次</summary>
-
-- [概要](#概要)
-- [パッケージマネージャーのインストール](#パッケージマネージャーのインストール)
-  - [Debian, Ubuntu, Fedora](#debian-ubuntu-fedora)
-  - [MacOS](#macos)
-- [WineとWinetricksのインストール](#wineとwinetricksのインストール)
-  - [Debian/Ubuntu](#debianubuntu)
-  - [Fedora](#fedora)
-  - [MacOS](#macos-1)
-    - [Zenityのインストール](#zenityのインストール)
-- [必要なコンポーネントのインストール](#必要なコンポーネントのインストール)
-- [BMSツールのダウンロードと展開](#bmsツールのダウンロードと展開)
-  - [BMSE](#bmse)
-  - [mBMplay](#mbmplay)
-  - [その他のツール](#その他のツール)
-    - [正常に起動するもの](#正常に起動するもの)
-- [Wineを指定して起動](#wineを指定して起動)
-  - [Ubuntu](#ubuntu)
-  - [MacOS](#macos-2)
-- [補足：フォントの変更](#補足フォントの変更)
-- [補足：コーデックについて](#補足コーデックについて)
-  - [Ubuntu](#ubuntu-1)
-  - [Debian](#debian)
-  - [Fedora](#fedora-1)
-  - [MacOS](#macos-3)
-
-
-</details>
 
 ## 概要
 
