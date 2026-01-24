@@ -353,14 +353,9 @@ cd (展開先ディレクトリ)
 regedit FontSetting.reg
 ```
 
-変更前
+[変更前](https://github.com/user-attachments/assets/72d1f18f-2077-4a85-a372-44569172bd12)
 
-<img width="1271" height="629" alt="レジストリ変更前のBMSE画面" src="https://github.com/user-attachments/assets/72d1f18f-2077-4a85-a372-44569172bd12" />
-
-変更後
-
-<img width="1271" height="629" alt="レジストリ変更後のBMSE画面" src="https://github.com/user-attachments/assets/cc6a17d3-bd0f-4e77-82ff-aca0dfdfd4b5" />
-
+[変更後](https://github.com/user-attachments/assets/cc6a17d3-bd0f-4e77-82ff-aca0dfdfd4b5)  
 文字が滑らかになっただけでなく、OBJのラベルの縦ズレや右側パネル部の文字下部の途切れも直っています。
 
 ## 補足：コーデックについて
