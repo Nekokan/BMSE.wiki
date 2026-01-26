@@ -161,7 +161,7 @@ The subsequent operations are the same as other systems. [Next Section](#install
 ## Installation of the required components.
 
 Install `cjkfonts` to resolve tofu characters, "□".   
-To install the font and runtime separately, run the following commands.  
+To install the font and runtime separately, run the following command.  
 If you want both together, see the tip below.
 ```Shell
 winetricks cjkfonts
