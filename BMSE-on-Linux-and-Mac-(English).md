@@ -65,7 +65,7 @@ sudo wget -NP /etc/apt/sources.list.d/ https://dl.winehq.org/wine-builds/(Distri
 ```
 
 Enable the 32-bit repository.  
-（Note）This operation is not required for Debian 14(Forky), Ubuntu 25.10, or later.
+（Note）This operation is not required for Debian 14(Forky), Ubuntu 25.10, and later.
 
 ```Shell
 sudo dpkg --add-architecture i386
