@@ -234,7 +234,7 @@ However, since running them on Wine is not officially supported (and in many cas
 * WoslicerIII (https://cerebralmuddystream.nekokan.dyndns.info/)
 * プナイプナイえんそう (https://docs.google.com/spreadsheets/d/1F5-xosqAK8QbAQJtKRAyE_u1g-Adn7uf693MuO0DKFc/edit?gid=0#gid=0)
   * garbled characters on the file name -> Run `unzip -O sjis file.zip` to extract.
-  * The window size is insufficient, so the contents on the right side are cut off. -> [Change the fonts](#optionalchanging-the-fonts) will resolve.
+  * The window size is insufficient, so the contents on the right side are cut off. -> [Changing the fonts](#optionalchanging-the-fonts) will resolve.
 
 </details>
 
