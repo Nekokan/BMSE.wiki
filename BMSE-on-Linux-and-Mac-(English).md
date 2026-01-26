@@ -131,7 +131,7 @@ brew install --no-quarantine wine-stable winetricks
 <details>
 <summary>Optional operation</summary>
 
-#### Install Zenity
+#### Installation of Zenity
 
 Install Zenity if you need it to display the Winetricks GUI.
 ```Shell
@@ -154,7 +154,7 @@ The operations below are the same as on Linux.
 
 
 
-## Install the required components.
+## Installation of the required components.
 
 Install `cjkfonts` to resolve tofu characters, "□".   
 To install the font and runtime separately, run the following commands.  
