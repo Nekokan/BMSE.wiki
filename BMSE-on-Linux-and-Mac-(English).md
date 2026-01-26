@@ -209,7 +209,7 @@ It will Work without your action other than the above set of operations.
 You don't need to install even `d3dx9` because the libraries are bundled by default.
 
 > [!important]
-> The full path for mBMplay cannot contain any characters that are not included in the ANSI encoding (i.e., Shift-JIS for Japanese).
+> The full path for mBMplay cannot contain characters not included in ANSI encoding, such as Shift-JIS for Japanese.
 
 > [!warning]
 > In mBMplay v3.24.0824.1, seeking through a song with a movie BGA causes the application to crash.  
