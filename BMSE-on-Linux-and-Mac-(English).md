@@ -21,7 +21,7 @@ Then paste it into the terminal app to run it.
 > Please click “Details” to read according to your own system.  
 
 > [!note]
-> Regarding MacOS, I have only tested Intel Macs. We are awaiting the report of the results on Apple Silicon Macs.
+> Regarding MacOS, I have only tested Intel Macs. I'm awaiting the report of the results on Apple Silicon Macs.
 
 ## Installation of the Package Manager
 
