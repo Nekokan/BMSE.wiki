@@ -209,7 +209,7 @@ It will Work without your action other than the above set of operations.
 You don't need to install even `d3dx9` because the libraries are bundled by default.
 
 > [!important]
-> mBMplay v3.24.0824.1 and older must be located without unicode character in its full-path.
+> The full path for mBMplay can't contain any characters not assigned in the system encoding.
 
 > [!warning]
 > In mBMplay v3.24.0824.1, seeking through a song with a movie BGA causes the application to crash.  
