@@ -2,7 +2,7 @@
 
 ## Overview
 
-This document is a installation guide for creators who want to create a BMS on non-Windows systems.  
+This document is an installation guide for creators who want to create a BMS on non-Windows systems.  
 I have confirmed that BMSE works using Wine, and will describe the procedure.
 
 ```
