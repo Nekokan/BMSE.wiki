@@ -82,6 +82,8 @@ The required libraries will also be installed.
 sudo apt install -y --install-recommends winehq-stable winetricks
 ```
 
+The subsequent operations are the same as other systems. [Next Section](#installation-of-the-required-components)
+
 </details>
 
 
@@ -104,6 +106,8 @@ The required libraries will also be installed.
 ```Shell
 sudo dnf install winehq-stable winetricks
 ```
+
+The subsequent operations are the same as other systems. [Next Section](#installation-of-the-required-components)
 
 </details>
 
@@ -145,7 +149,7 @@ winetricks
 
 </details>
 
-The operations below are the same as on Linux.
+The subsequent operations are the same as other systems. [Next Section](#installation-of-the-required-components)
 
 ***
 
@@ -230,7 +234,7 @@ However, since running them on Wine is not officially supported (and in many cas
 * WoslicerIII (https://cerebralmuddystream.nekokan.dyndns.info/)
 * プナイプナイえんそう (https://docs.google.com/spreadsheets/d/1F5-xosqAK8QbAQJtKRAyE_u1g-Adn7uf693MuO0DKFc/edit?gid=0#gid=0)
   * garbled characters on the file name -> Run `unzip -O sjis file.zip` to extract.
-  * The window size is insufficient, so the contents on the right side are cut off. -> [Change the fonts](#Optionalchangingthefonts) will resolve.
+  * The window size is insufficient, so the contents on the right side are cut off. -> [Change the fonts](#optionalchanging-the-fonts) will resolve.
 
 </details>
 
@@ -300,7 +304,7 @@ SUCCESS！ You are the BEST!
 
 ***
 
-## Optional:Changing fonts
+## Optional:Changing the fonts
 
 The BMSE launched up to this point has jagged fonts that look a bit messy.  
 Also, the font size is too large, causing the bottom to be cut off.  
