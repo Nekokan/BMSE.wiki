@@ -364,7 +364,7 @@ I have prepared the file in advance, so please download and extract it.
 
 Run the following commands to apply its contents.
 ```Shell
-cd (DIRECTORY_TO_THE_FILE)
+cd (DIRECTORY_OF_THE_FILE)
 regedit FontSetting.reg
 ```
 
