@@ -380,6 +380,9 @@ Not only the characters are smoother, and the vertical offset on the OBJ label a
 
 ## Optional:Codecs
 
+When previewing key sounds or playing back in the viewer, some audio or video files may not play.  
+In such cases, install the codecs directly on the system itself.
+
 The following packages and installation commands are likely to resolve the issue for each system. 
 
 > [!tip]
