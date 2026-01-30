@@ -360,7 +360,7 @@ Windows Registry Editor Version 5.00
 
 I have prepared the file in advance.
 
-* [FontSetting.zip](https://github.com/user-attachments/files/24832169/FontSetting.zip)
+* [FontSetting.txt](https://github.com/user-attachments/files/24955120/FontSetting.txt)
 
 Run the following commands to download the file and apply its contents.
 ```Shell
