@@ -7,7 +7,7 @@ I have confirmed that BMSE works using Wine, and will describe the procedure.
 
 ```
 This format means to run the command as a general user.
-You can copy the contents to the clipboard by Clicking on the icon on the far right.  
+You can copy the contents to the clipboard by clicking on the icon on the far right.  
 Then paste it into the terminal app to run it.
 ```
 
@@ -209,7 +209,7 @@ It will Work without your action other than the above set of operations.
 You don't need to install even `d3dx9` because the libraries are bundled by default.
 
 > [!important]
-> The full path for mBMplay cannot contain characters not included in ANSI encoding, such as Shift-JIS for Japanese.
+> The full path for mBMplay cannot contain characters not included in ANSI encoding, such as Shift-JIS for Japanese system.
 
 > [!warning]
 > In mBMplay v3.24.0824.1, seeking through a song with a movie BGA causes the application to crash.  
