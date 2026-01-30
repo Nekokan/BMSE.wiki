@@ -346,14 +346,16 @@ Windows Registry Editor Version 5.00
 "FontSmoothingType"=dword:00000002
 ```
 
-あらかじめファイルを作成したので、ダウンロードして展開してください。
+あらかじめファイルを作成しました。
 
-* [FontSetting.zip](https://github.com/user-attachments/files/24832169/FontSetting.zip)
+* [FontSetting.txt](https://github.com/user-attachments/files/24955120/FontSetting.txt)
 
-ファイルの内容を適用するコマンドは以下の通りです。
+以下のコマンドで、ファイルをダウンロードして内容を適用します。
 ```Shell
-cd (展開先ディレクトリ)
-regedit FontSetting.reg
+URL="https://github.com/user-attachments/files/24955120/FontSetting.txt"
+command -v wget >/dev/null && wget "$URL" || curl -OL "$URL"
+regedit FontSetting.txt
+rm FontSetting.txt
 ```
 
 [変更前](https://github.com/user-attachments/assets/72d1f18f-2077-4a85-a372-44569172bd12)
