@@ -314,8 +314,8 @@ sudo apt install fonts-horai-umefont
 <details>
 <summary>Fedoraの場合</summary>
 
-```
-sudo dnf install horai-ume-fonts
+```Shell
+sudo dnf install horai-ume-uigothic-fonts horai-ume-gothic-fonts 
 ```
 </details>
 
