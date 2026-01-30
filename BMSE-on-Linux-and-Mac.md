@@ -272,7 +272,8 @@ Finderを使用してBMSE.exeを右クリックし、"このアプリケーシ�
  
 <img width="409" height="121" alt="MacOSでBMSE.exeを右クリック" src="https://github.com/user-attachments/assets/974824b8-1e82-4d7a-a179-e86984f263a4" />
 
-"Wine Stable"を選択。"常にこのアプリケーションで開く"にチェックを入れても構いません。
+"Wine Stable"を選択。  
+"常にこのアプリケーションで開く"をオンにするとBMSE.exeをダブルクリックで起動できます。
 
 <img width="619" height="447" alt="MacOSでWine Stableで開く" src="https://github.com/user-attachments/assets/25aa557d-e710-437c-873b-04f3ce313429" />
 
