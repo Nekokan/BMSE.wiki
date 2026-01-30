@@ -243,9 +243,10 @@ BMSE.exeを右クリックし、"アプリを指定して開く"をクリック�
 
 <img width="325" height="111" alt="UbuntuでBMSE.exeを右クリック" src="https://github.com/user-attachments/assets/6a183c65-291a-48ed-905c-1f85a5b5d9ac" /> 
 
-"Wine Windowsプログラムローダー"を選択し"開く"をクリックします。
+"Wine Windowsプログラムローダー"を選択し"開く"をクリックします。  
+"常にこのファイルの種類を使用する"をオンにするとBMSE.exeをダブルクリックで起動できます。
 
-<img width="440" height="289" alt="UbuntuでWine Windowsプログラムローダーで開く" src="https://github.com/user-attachments/assets/81df548c-d968-4600-9e40-63b913a88d8d" />
+<img width="432" height="558" alt="UbuntuでWine Windowsプログラムローダーを指定して開く" src="https://github.com/user-attachments/assets/db3dea74-4859-4967-87e9-cdec9f743358" />
 
 あるいはコマンドラインが好きな方は以下を実行します：
 
