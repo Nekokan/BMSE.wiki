@@ -353,7 +353,7 @@ Windows Registry Editor Version 5.00
 以下のコマンドで、ファイルをダウンロードして内容を適用します。
 ```Shell
 URL="https://github.com/user-attachments/files/24955120/FontSetting.txt"
-command -v wget >/dev/null && wget "$URL" || curl -OL "$URL"
+command -v wget >/dev/null 2>&1 && wget "$URL" || curl -OL "$URL"
 regedit FontSetting.txt
 rm FontSetting.txt
 ```
