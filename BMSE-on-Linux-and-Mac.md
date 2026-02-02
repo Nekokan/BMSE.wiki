@@ -356,7 +356,7 @@ Windows Registry Editor Version 5.00
 ```Shell
 URL="https://github.com/user-attachments/files/24955120/FontSetting.txt"
 command -v wget >/dev/null 2>&1 && wget "$URL" || curl -OL "$URL"
-regedit FontSetting.txt
+wine regedit FontSetting.txt
 rm FontSetting.txt
 ```
 
