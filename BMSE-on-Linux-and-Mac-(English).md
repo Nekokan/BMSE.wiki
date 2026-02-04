@@ -23,11 +23,36 @@ Then paste it into the terminal app to run it.
 > [!note]
 > Only Intel Mac is tested for MacOS. I'm awaiting the report of the results on Apple Silicon Macs.
 
-## Installation of the Package Manager
+## Preparation for Installation
 
 ### Debian, Ubuntu, Fedora
 
 You don't need any operation because it is installed by default.
+
+
+### ChromeOS version 144 (Intel CPUs)
+
+<details>
+<summary>Details</summary>
+
+In the Setting app, Click on "About ChromeOS" - "Developer" - "Linux Development Environment" "Setting" button。  
+<img width="989" height="834" alt="ChromeOSのLinux開発環境の設定" src="https://github.com/user-attachments/assets/793c9b36-4250-4bb5-bdfd-430f88a07dce" />
+
+A window "Setup the Linux Development Environment" appears and you need to set.  
+<img width="782" height="664" alt="Screenshot 2026-02-04 18 28 54" src="https://github.com/user-attachments/assets/474407ec-c5fd-4f17-a829-66c2454f7f20" />
+
+The terminal appears and you can run the installation commands.  
+<img width="652" height="484" alt="Screenshot 2026-02-04 19 52 24" src="https://github.com/user-attachments/assets/368eb91f-4b29-40c2-8799-1d9fd94cd69a" />
+
+If you have closed the app, you can start the app by clicking on the `Terminal` icon and  
+<img width="74" height="77" alt="Screenshot 2026-02-04 19 53 46" src="https://github.com/user-attachments/assets/f7a5030a-fede-4bed-9770-9ec63506e002" />  
+clicking on the `penguin`.  
+<img width="652" height="484" alt="Screenshot 2026-02-04 19 54 15" src="https://github.com/user-attachments/assets/2bc82af6-ed3d-43e5-959c-5a580f403fe2" />
+
+The following steps are the same as for `Debian 12 (bookworm)`.
+
+</details>
+
 
 ### MacOS
 
@@ -46,7 +71,7 @@ The installation command is as follows:
 
 ## Installation of Wine and Winetricks
 
-### Debian/Ubuntu
+### Debian/Ubuntu/ChromeOS
 
 <details>
 <summary>Details</summary>
@@ -79,7 +104,7 @@ sudo apt update
 Install Wine and Winetricks together.  
 The required libraries will also be installed.
 ```Shell
-sudo apt install -y --install-recommends winehq-stable winetricks
+sudo apt install -y --install-recommends winehq-stable winetricks zenity
 ```
 
 The subsequent operations are the same as other systems. [Next Section](#installation-of-the-required-components)
@@ -104,7 +129,7 @@ sudo dnf config-manager addrepo --from-repofile=https://dl.winehq.org/wine-build
 Install Wine and Winetricks together by following command.  
 The required libraries will also be installed.
 ```Shell
-sudo dnf install winehq-stable winetricks
+sudo dnf install winehq-stable winetricks zenity
 ```
 
 The subsequent operations are the same as other systems. [Next Section](#installation-of-the-required-components)
@@ -129,22 +154,7 @@ When this message appears, the system is waiting for input.
 Press RETURN/ENTER key to resume the process.
 
 ```Shell
-brew install --no-quarantine wine-stable winetricks
-```
-
-<details>
-<summary>Optional operation</summary>
-
-#### Installation of Zenity
-
-Install Zenity if you need it to display the Winetricks GUI.
-```Shell
-brew install zenity
-```
-
-Run the following command to check if the window pops up:
-```Shell
-winetricks
+brew install --no-quarantine wine-stable winetricks zenity
 ```
 
 </details>
@@ -159,6 +169,11 @@ The subsequent operations are the same as other systems. [Next Section](#install
 
 
 ## Installation of the required components.
+
+Update the Winetricks to the latest version.
+```Shell
+winetricks --self-update
+```
 
 Install `cjkfonts` to resolve tofu characters, "□".   
 To install the font and runtime separately, run the following command.  
@@ -177,7 +192,7 @@ winetricks -q dotnet48
 ```
 
 > [!tip]
-> You can install fonts and runtime together. The command for that is as follows.
+> Alternatively you can install fonts and runtime together. The command for that is as follows.
 > ```Shell
 > winetricks -q cjkfonts dotnet48
 > ```
@@ -273,6 +288,43 @@ SUCCESS! Have a superb creation life!
 
 </details>
 
+
+
+### ChromeOS
+
+<details>
+<summary>詳細</summary>
+
+Move the BMS tools you want to use into the "Linux Files" folder.  
+This time, I created a folder called "BMS-Tool" and moved the tools into it.  
+(Note) The tools cannot start unless it is moved.
+
+<img width="789" height="537" alt="ChromeOSでLinuxファイルに移動" src="https://github.com/user-attachments/assets/ff995e35-6683-45e5-be2d-acf5aa41680c" />
+
+Right-click on BMSE.exe at the destination, and click on the "Wine Windows Program Loader".  
+<img width="789" height="537" alt="ChromeOSでBMSEを右クリック" src="https://github.com/user-attachments/assets/0b934ec3-173a-4e57-a1ef-e7c35be0d1ab" />
+
+Or if you prefer commands, use the following：
+
+```bash
+cd (BMSE_DIRECTORY)
+wine BMSE.exe
+```
+
+<img width="960" height="540" alt="ChromeOSでBMSEとmBMplayが起動している様子" src="https://github.com/user-attachments/assets/e5468705-7ee1-4d50-af16-73d26b2190eb" />
+
+SUCCESS! Congratulations!
+
+
+
+***
+
+</details>
+
+
+
+
+
 ### MacOS
 
 <details>
@@ -313,7 +365,7 @@ Therefore, we will change the fonts.
 Download the new fonts: “Ume UI Gothic” and “Ume Gothic”.
 
 <details>
-<summary>Debian/Ubuntu</summary>
+<summary>Debian/Ubuntu/ChromeOS</summary>
 
 ```
 sudo apt update
@@ -413,7 +465,7 @@ sudo apt install gstreamer1.0-plugins-bad
 ```
 </details>
 
-### Debian
+### Debian/ChromeOS
 
 <details>
 <summary>Details</summary>
