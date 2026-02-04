@@ -359,7 +359,7 @@ wine BMSE.exe
 変更後のフォント、梅UIゴシックと梅ゴシックをダウンロードします。
 
 <details>
-<summary>Debian/Ubuntuの場合</summary>
+<summary>Debian/Ubuntu/ChromeOSの場合</summary>
 
 ```
 sudo apt update
@@ -453,7 +453,7 @@ sudo apt install gstreamer1.0-plugins-bad
 ```
 </details>
 
-### Debian
+### Debian/ChromeOS
 
 <details>
 <summary>詳細</summary>
