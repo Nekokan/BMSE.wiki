@@ -21,11 +21,41 @@ BMSEがWineを利用して動くことが確認できたため、その手順を
 > [!note]
 > MacOSはIntel Macのみ検証しています。Apple Silicon Macの情報お待ちしてします。
 
-## パッケージマネージャーのインストール
+## インストールのための準備
 
 ### Debian, Ubuntu, Fedora
 
 標準的に備わっているため操作は必要ありません。
+
+
+
+
+### ChromeOS バージョン 144 (Intel CPUs)
+
+<details>
+<summary>詳細</summary>
+
+設定から"ChromeOSについて" - "デベロッパー" - "Linux 開発環境" の設定ボタンをクリックします。  
+<img width="989" height="834" alt="ChromeOSのLinux開発環境の設定" src="https://github.com/user-attachments/assets/793c9b36-4250-4bb5-bdfd-430f88a07dce" />
+
+Linux開発環境をセットアップするというウィンドウが表示されるので設定します。  
+<img width="782" height="664" alt="Screenshot 2026-02-04 18 28 54" src="https://github.com/user-attachments/assets/474407ec-c5fd-4f17-a829-66c2454f7f20" />
+
+ターミナルが表示されるので必要なコマンドを入力していきます。  
+<img width="652" height="484" alt="Screenshot 2026-02-04 19 52 24" src="https://github.com/user-attachments/assets/368eb91f-4b29-40c2-8799-1d9fd94cd69a" />
+
+一度閉じた後は、ターミナルアプリをクリックした後、  
+<img width="74" height="77" alt="Screenshot 2026-02-04 19 53 46" src="https://github.com/user-attachments/assets/f7a5030a-fede-4bed-9770-9ec63506e002" />  
+"penguin"をクリックして起動します。  
+<img width="652" height="484" alt="Screenshot 2026-02-04 19 54 15" src="https://github.com/user-attachments/assets/2bc82af6-ed3d-43e5-959c-5a580f403fe2" />
+
+以降の操作は`Debian12 (bookworm)`と同等です。
+
+</details>
+
+
+
+
 
 ### MacOS
 
@@ -44,7 +74,7 @@ MacOSのパッケージマネージャーはほかにMacPortsもありますが�
 
 ## WineとWinetricksのインストール
 
-### Debian/Ubuntu
+### Debian/Ubuntu/ChromeOS
 
 <details>
 <summary>詳細</summary>
@@ -77,7 +107,7 @@ sudo apt update
 Wineと同時に、支援ツールであるWinetricksをまとめてインストールします。  
 必要なライブラリも自動的にインストールされます。
 ```Shell
-sudo apt install -y --install-recommends winehq-stable winetricks
+sudo apt install -y --install-recommends winehq-stable winetricks zenity
 ```
 
 </details>
@@ -100,7 +130,7 @@ sudo dnf config-manager addrepo --from-repofile=https://dl.winehq.org/wine-build
 以下のコマンドでWineと同時に、支援ツールであるWinetricksをまとめてインストールします。  
 必要なライブラリも自動的にインストールされます。
 ```Shell
-sudo dnf install winehq-stable winetricks
+sudo dnf install winehq-stable winetricks zenity
 ```
 
 </details>
@@ -122,22 +152,7 @@ Homebrewを使用してWineとWinetricksをインストールします。
 と表示が出たら入力待ちになります。Return/Enterキーを押すと処理が続行します。
 
 ```Shell
-brew install --no-quarantine wine-stable winetricks
-```
-
-<details>
-<summary>必須ではない操作</summary>
-
-#### Zenityのインストール
-
-WinetricksのGUIを表示するためにzenityを使用するため、必要であればインストールします。
-```Shell
-brew install zenity
-```
-
-以下のコマンドでウィンドウが表示されることを確認してみてください。
-```Shell
-winetricks
+brew install --no-quarantine wine-stable winetricks zenity
 ```
 
 </details>
@@ -152,6 +167,11 @@ winetricks
 
 
 ## 必要なコンポーネントのインストール
+
+まずWinetricksを最新版にアップデートします。
+```
+sudo winetricks --self-update
+```
 
 Tofu文字"□"を解消するために`cjkfonts`をインストールします。  
 フォントとランタイムを別々にインストールする場合は以下のコマンドを実行します。まとめたい場合は後述Tip。
@@ -262,6 +282,42 @@ wine BMSE.exe
 ***
 
 </details>
+
+
+### ChromeOS
+
+<details>
+<summary>詳細</summary>
+
+使用したいBMSツールを"Linuxファイル"に移動させます。  
+ここでは`BMS-Tool`というフォルダを作成して格納させました。  
+（注）移動させなければ起動できません。
+
+<img width="789" height="537" alt="ChromeOSでLinuxファイルに移動" src="https://github.com/user-attachments/assets/ff995e35-6683-45e5-be2d-acf5aa41680c" />
+
+移動先でBMSE.exeを右クリックし、"Wine Windowsプログラムローダー"を選択し"開く"をクリックします。  
+<img width="789" height="537" alt="ChromeOSでBMSEを右クリック" src="https://github.com/user-attachments/assets/0b934ec3-173a-4e57-a1ef-e7c35be0d1ab" />
+
+
+あるいはコマンドラインが好きな方は以下を実行します：
+
+```bash
+cd (BMSE_DIRECTORY)
+wine BMSE.exe
+```
+
+<img width="960" height="540" alt="ChromeOSでBMSEとmBMplayが起動している様子" src="https://github.com/user-attachments/assets/e5468705-7ee1-4d50-af16-73d26b2190eb" />
+
+成功！ おめでとうございます。
+
+
+
+***
+
+</details>
+
+
+
 
 ### MacOS
 
