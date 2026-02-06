@@ -49,6 +49,16 @@ Linux開発環境をセットアップするというウィンドウが表示さ
 "penguin"をクリックして起動します。  
 <img width="652" height="484" alt="Screenshot 2026-02-04 19 54 15" src="https://github.com/user-attachments/assets/2bc82af6-ed3d-43e5-959c-5a580f403fe2" />
 
+次の`add-apt-repository`コマンドのためのパッケージをインストールします。
+```
+sudo apt install -y software-properties-common
+```
+
+`winetricks`のために`contrib`レポジトリを有効にします。
+```
+sudo add-apt-repository contrib
+```
+
 以降の操作は`Debian12 (bookworm)`と同等です。
 
 </details>
