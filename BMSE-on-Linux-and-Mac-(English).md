@@ -49,7 +49,17 @@ If you have closed the app, you can start the app by clicking on the `Terminal` 
 clicking on the `penguin`.  
 <img width="652" height="484" alt="Screenshot 2026-02-04 19 54 15" src="https://github.com/user-attachments/assets/2bc82af6-ed3d-43e5-959c-5a580f403fe2" />
 
-The following steps are the same as for `Debian 12 (bookworm)`.
+Install the package for the command, `add-apt-repository`, which is used in the next step.
+```
+sudo apt install -y software-properties-common
+```
+
+Enable the `contrib` repository for installing `winetricks`.
+```
+sudo add-apt-repository contrib
+```
+
+The steps from here onward are the same as for `Debian 12 (bookworm)`.
 
 </details>
 
