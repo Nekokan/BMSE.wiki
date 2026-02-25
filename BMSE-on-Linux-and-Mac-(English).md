@@ -1,4 +1,4 @@
-# BMS Creation on Linux and Mac
+# BMS Creation on Linux and macOS
 
 ## Overview
 
@@ -21,11 +21,11 @@ Then paste it into the terminal app to run it.
 > Please click “Details” to read according to your own system.  
 
 > [!note]
-> Only Intel Mac is tested for MacOS. I'm awaiting the report of the results on Apple Silicon Macs.
+> Only Intel Mac is tested for macOS. I'm awaiting the report of the results on Apple Silicon Macs.
 
 ## Preparation for Installation
 
-### Debian, Ubuntu, Fedora
+### Debian, Ubuntu, Fedora, ArchLinux
 
 You don't need any operation because it is installed by default.
 
@@ -64,7 +64,7 @@ The steps from here onward are the same as for `Debian 12 (bookworm)`.
 </details>
 
 
-### MacOS
+### macOS
 
 <details>
 <summary>Details</summary>
@@ -150,7 +150,22 @@ The subsequent operations are the same as other systems. [Next Section](#install
 
 
 
-### MacOS
+### ArchLinux
+<details>
+<summary>Details</summary>
+
+If you are using the ArchLinux, you don't need to add a repository because you can get the latest Wine from the default repository.  
+The only thing you should do is run the following command:
+
+```Shell
+sudo pacman -S wine winetricks zenity
+```
+
+The subsequent operations are the same as other systems. [Next Section](#installation-of-the-required-components)
+
+</details>
+
+### macOS
 
 <details>
 <summary>Details</summary>
@@ -166,8 +181,6 @@ Press RETURN/ENTER key to resume the process.
 ```Shell
 brew install --no-quarantine wine-stable winetricks zenity
 ```
-
-</details>
 
 The subsequent operations are the same as other systems. [Next Section](#installation-of-the-required-components)
 
@@ -210,7 +223,7 @@ winetricks -q dotnet48
 > [!tip]
 > You can use GUI with following command if you prefer it.  
 > But Your action is required.  
-> Two installer windows will appear, `dotnet40` and `dotnet48`.
+> Two installer windows, `dotnet40` and `dotnet48`, will appear.
 > ```Shell
 > winetricks cjkfonts dotnet48
 > ```
@@ -323,7 +336,7 @@ wine BMSE.exe
 
 <img width="960" height="540" alt="ChromeOSでBMSEとmBMplayが起動している様子" src="https://github.com/user-attachments/assets/e5468705-7ee1-4d50-af16-73d26b2190eb" />
 
-SUCCESS! Congratulations!
+SUCCESS! Fantastic!
 
 
 
@@ -335,7 +348,7 @@ SUCCESS! Congratulations!
 
 
 
-### MacOS
+### macOS
 
 <details>
 <summary>Details</summary>
@@ -392,7 +405,31 @@ sudo dnf install horai-ume-uigothic-fonts horai-ume-gothic-fonts
 </details>
 
 <details>
-<summary>Mac</summary>
+<summary>ArchLinux</summary>
+
+Install requirements to install `yay-bin`.
+
+```Shell
+sudo pacman -S --needed git base-devel
+```
+
+Install `yay-bin` to install the fonts on the [AUR](https://aur.archlinux.org/).
+
+```Shell
+git clone https://aur.archlinux.org/yay-bin.git
+cd yay-bin
+makepkg -si
+```
+
+Install the new fonts `ttf-ume` using `yay` command.
+```Shell
+yay -S ttf-ume
+```
+
+</details>
+
+<details>
+<summary>macOS</summary>
 
 I mirrored them under the license because the official page is not available.
 
@@ -519,7 +556,29 @@ sudo dnf install gstreamer1-plugins-bad-free
 ```
 </details>
 
-### MacOS
+### ArchLinux
+
+<details>
+<summary>Details</summary>
+
+```Shell
+sudo pacman -S gst-libav
+```
+```Shell
+sudo pacman -S gst-plugins-base
+```
+```Shell
+sudo pacman -S gst-plugins-good
+```
+```Shell
+sudo pacman -S gst-plugins-ugly
+```
+```Shell
+sudo pacman -S gst-plugins-bad
+```
+</details>
+
+### macOS
 
 In most cases, Ogg Vorbis, FLAC, MP4, and other formats will play correctly.  
 If playback fails, try installing the QuickTime codec. (Not confirmed.)
