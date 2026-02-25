@@ -1,4 +1,4 @@
-# Linux, MacOS環境でのBMS制作
+# Linux, macOS環境でのBMS制作
 
 ## 概要
 
@@ -19,11 +19,11 @@ BMSEがWineを利用して動くことが確認できたため、その手順を
 > 各自の環境に合わせて"詳細"をクリックして読んでください。
 
 > [!note]
-> MacOSはIntel Macのみ検証しています。Apple Silicon Macの情報お待ちしてします。
+> macOSはIntel Macのみ検証しています。Apple Silicon Macの情報お待ちしてします。
 
 ## インストールのための準備
 
-### Debian, Ubuntu, Fedora
+### Debian, Ubuntu, Fedora, ArchLinux
 
 標準的に備わっているため操作は必要ありません。
 
@@ -67,13 +67,13 @@ sudo add-apt-repository contrib
 
 
 
-### MacOS
+### macOS
 
 <details>
 <summary>詳細</summary>
 
-MacOSの場合のみ、パッケージマネージャーそのもののインストールが必要です。  
-MacOSのパッケージマネージャーはほかにMacPortsもありますが、ここでは[Homebrew](https://brew.sh/ja/)を使用します。  
+macOSの場合のみ、パッケージマネージャーそのもののインストールが必要です。  
+macOSのパッケージマネージャーはほかにMacPortsもありますが、ここでは[Homebrew](https://brew.sh/ja/)を使用します。  
 インストールのためのコマンドは以下。
 
 ```Shell
@@ -120,6 +120,8 @@ Wineと同時に、支援ツールであるWinetricksをまとめてインスト
 sudo apt install -y --install-recommends winehq-stable winetricks zenity
 ```
 
+以降の操作は他の環境と共通します。[次の操作](#必要なコンポーネントのインストール)
+
 </details>
 
 
@@ -143,13 +145,35 @@ sudo dnf config-manager addrepo --from-repofile=https://dl.winehq.org/wine-build
 sudo dnf install winehq-stable winetricks zenity
 ```
 
+以降の操作は他の環境と共通します。[次の操作](#必要なコンポーネントのインストール)
+
 </details>
 
 
 
 
 
-### MacOS
+### ArchLinux
+
+<details>
+<summary>詳細</summary>
+
+ArchLinuxの場合は公式のレポジトリから最新版Wineが取得できるため、レポジトリの追加は必要ありません。  
+インストールのコマンド1つ実行するのみです。
+
+```Shell
+sudo pacman -S wine winetricks zenity
+```
+
+以降の操作は他の環境と共通します。[次の操作](#必要なコンポーネントのインストール)
+
+</details>
+
+
+
+
+
+### macOS
 
 <details>
 <summary>詳細</summary>
@@ -165,9 +189,11 @@ Homebrewを使用してWineとWinetricksをインストールします。
 brew install --no-quarantine wine-stable winetricks zenity
 ```
 
+以降の操作は他の環境と共通します。[次の操作](#必要なコンポーネントのインストール)
+
 </details>
 
-以降の操作はLinuxと共通します。
+
 
 ***
 
@@ -318,7 +344,7 @@ wine BMSE.exe
 
 <img width="960" height="540" alt="ChromeOSでBMSEとmBMplayが起動している様子" src="https://github.com/user-attachments/assets/e5468705-7ee1-4d50-af16-73d26b2190eb" />
 
-成功！ おめでとうございます。
+成功！ ファンタスティック！
 
 
 
@@ -329,7 +355,7 @@ wine BMSE.exe
 
 
 
-### MacOS
+### macOS
 
 <details>
 <summary>詳細</summary>
@@ -371,10 +397,11 @@ wine BMSE.exe
 <details>
 <summary>Debian/Ubuntu/ChromeOSの場合</summary>
 
-```
+```Shell
 sudo apt update
 sudo apt install fonts-horai-umefont
 ```
+
 </details>
 
 <details>
@@ -383,10 +410,35 @@ sudo apt install fonts-horai-umefont
 ```Shell
 sudo dnf install horai-ume-uigothic-fonts horai-ume-gothic-fonts 
 ```
+
 </details>
 
 <details>
-<summary>Macの場合</summary>
+<summary>ArchLinuxの場合</summary>
+
+`yay-bin`をインストールするために必要なものをインストールします。
+
+```Shell
+sudo pacman -S --needed git base-devel
+```
+
+[AUR](https://aur.archlinux.org/)にあるフォントをインストールするために`yay-bin`をインストールします。
+
+```Shell
+git clone https://aur.archlinux.org/yay-bin.git
+cd yay-bin
+makepkg -si
+```
+
+`yay`コマンドを使って`ttf-ume`フォントをインストールします。
+```Shell
+yay -S ttf-ume
+```
+
+</details>
+
+<details>
+<summary>macOSの場合</summary>
 
 公式ページがなくなっているため、ライセンスに従いミラーリングしました。
 
@@ -507,7 +559,29 @@ sudo dnf install gstreamer1-plugins-bad-free
 ```
 </details>
 
-### MacOS
+### ArchLinux
+
+<details>
+<summary>詳細</summary>
+
+```Shell
+sudo pacman -S gst-libav
+```
+```Shell
+sudo pacman -S gst-plugins-base
+```
+```Shell
+sudo pacman -S gst-plugins-good
+```
+```Shell
+sudo pacman -S gst-plugins-ugly
+```
+```Shell
+sudo pacman -S gst-plugins-bad
+```
+</details>
+
+### macOS
 
 OggVorbis、FLAC、MP4等、多くの場合正常に再生されます。  
 再生されない場合はQuickTimeのコーデックをインストールしてみてください。（未検証）
