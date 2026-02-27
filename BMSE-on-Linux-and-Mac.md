@@ -77,29 +77,6 @@ macOSのパッケージマネージャーはほかにMacPortsもありますが�
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 ```
 
-<details>
-<summary>Apple Silicon Macの場合</summary>
-
-CPUがApple Silicon（m1,m2,...）のMacの場合、WineとWinetricksを使用するために別途 Rosetta 2 が必要ですので、ここでインストールします。
-
-```Shell
-softwareupdate --install-rosetta
-```
-
-> I have read and agree to the terms of the software license agreement. A list of A pple SLAs may be found here: https://www.apple.com/legal/sla/  
-> Type A and press return to agree:
-
-という表示が出るので、`A`と入力してRETURNキーを押すとインストールされます。
-
-インストールしたら`wine`や`winetricks`コマンドを実行してエラーが出ないことを確かめてください。  
-インストールされていない場合、`Bad CPU type in executable.`というウィンドウが表示されます。  
-<details>
-<summary>ウィンドウの図</summary>
-
-<img width="420" height="140" alt="Bad_CPU_type" src="https://github.com/user-attachments/assets/24dfce9b-1263-4d26-935c-01dcd6a3db01" />
-
-</details>
-
 </details>
 
 ## WineとWinetricksのインストール
@@ -209,18 +186,37 @@ Homebrewを使用してWineとWinetricksをインストールします。
 brew install --no-quarantine wine-stable winetricks zenity
 ```
 
-以降の操作は他の環境と共通します。[次の操作](#必要なコンポーネントのインストール)
+<details>
+<summary>Apple Silicon Macの場合</summary>
+
+CPUがApple Silicon（m1,m2,...）のMacの場合、WineとWinetricksを使用するために別途 Rosetta 2 が必要ですので、ここでインストールします。
+
+```Shell
+softwareupdate --install-rosetta
+```
+
+> I have read and agree to the terms of the software license agreement. A list of A pple SLAs may be found here: https://www.apple.com/legal/sla/  
+> Type A and press return to agree:
+
+という表示が出るので、`A`と入力してRETURNキーを押すとインストールされます。
+
+インストールしたら`wine`や`winetricks`コマンドを実行してエラーが出ないことを確かめてください。  
+インストールされていない場合、`Bad CPU type in executable.`というウィンドウが表示されます。
+
+<details>
+<summary>ウィンドウの図</summary>
+
+<img width="420" height="140" alt="Bad_CPU_type" src="https://github.com/user-attachments/assets/24dfce9b-1263-4d26-935c-01dcd6a3db01" />
 
 </details>
 
+</details>
 
+以降の操作は他の環境と共通します。[次の操作](#必要なコンポーネントのインストール)
 
 ***
 
 </details>
-
-
-
 
 ## 必要なコンポーネントのインストール
 
