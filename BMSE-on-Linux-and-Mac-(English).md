@@ -180,7 +180,7 @@ brew install --no-quarantine wine-stable winetricks zenity
 ```
 
 <details>
-<summary>Apple Silicon Macの場合</summary>
+<summary>Apple Silicon Mac</summary>
 
 If your mac's CPU is Apple Silicon (m1, m2, etc), you need Rosetta 2 to use `wine` and `winetricks` commands.  
 Install it using following command:
