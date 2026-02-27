@@ -20,9 +20,6 @@ Then paste it into the terminal app to run it.
 > The sections separated by OS and distribution are hidden to prevent accidental operation.  
 > Please click “Details” to read according to your own system.  
 
-> [!note]
-> Only Intel Mac is tested for macOS. I'm awaiting the report of the results on Apple Silicon Macs.
-
 ## Preparation for Installation
 
 ### Debian, Ubuntu, Fedora, ArchLinux
@@ -181,6 +178,33 @@ Press RETURN/ENTER key to resume the process.
 ```Shell
 brew install --no-quarantine wine-stable winetricks zenity
 ```
+
+<details>
+<summary>Apple Silicon Macの場合</summary>
+
+If your mac's CPU is Apple Silicon (m1, m2, etc), you need Rosetta 2 to use `wine` and `winetricks` commands.  
+Install it using following command:
+
+```Shell
+softwareupdate --install-rosetta
+```
+
+> I have read and agree to the terms of the software license agreement. A list of Apple SLAs may be found here: https://www.apple.com/legal/sla/  
+> Type A and press return to agree:
+
+When this message appears, type `A` and press the Return key to continue the installation process.
+
+After the installation, make sure that `wine` and `winetricks` commands are available.  
+If Rosetta 2 isn't installed, a window which says like `Bad CPU type in executable.` will pop up.
+
+<details>
+<summary>Picture of the window</summary>
+
+<img width="420" height="140" alt="Bad_CPU_type" src="https://github.com/user-attachments/assets/24dfce9b-1263-4d26-935c-01dcd6a3db01" />
+
+</details>
+
+</details>
 
 The subsequent operations are the same as other systems. [Next Section](#installation-of-the-required-components)
 
