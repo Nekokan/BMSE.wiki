@@ -183,7 +183,7 @@ Homebrewを使用してWineとWinetricksをインストールします。
 と表示が出たら入力待ちになります。Return/Enterキーを押すと処理が続行します。
 
 ```Shell
-brew install --no-quarantine wine-stable winetricks zenity
+brew install wine-stable winetricks zenity
 ```
 
 <details>
