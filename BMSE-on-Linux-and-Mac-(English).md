@@ -176,7 +176,7 @@ When this message appears, the system is waiting for input.
 Press RETURN/ENTER key to resume the process.
 
 ```Shell
-brew install --no-quarantine wine-stable winetricks zenity
+brew install wine-stable winetricks zenity
 ```
 
 <details>
